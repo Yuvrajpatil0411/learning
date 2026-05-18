@@ -3,3 +3,5 @@ git add / git add *
 git commint -m "message"
 git push 
 git pull 
+git push origin master
+git clone 
