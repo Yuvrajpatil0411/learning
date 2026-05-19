@@ -1,1 +1,8 @@
-Print("Hello dosto")
+def hello():
+    """
+    this is demo
+    """
+return ("Hello dosto")
+
+
+hello()
